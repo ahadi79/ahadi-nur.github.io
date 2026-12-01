@@ -13,14 +13,23 @@ const codvedaDomains = new Set([
 ]);
 
 function analysisWorkGroup(domain: string) {
-  if (codvedaDomains.has(domain)) return 0;
-  if (domain === "Marketing") return 1;
-  return 2;
+  if (domain === "Business Analysis") return 0;
+  if (codvedaDomains.has(domain)) return 1;
+  if (domain === "Marketing") return 2;
+  return 3;
 }
 
 export const analysisWork = parseContent(
   z.array(analysisWorkSchema),
   [
+    {
+      icon: "briefcase",
+      domain: "Business Analysis",
+      title: "Hospital Appointment Booking Analysis",
+      analysed:
+        "a fictional hospital booking problem into stakeholders, process flows, requirements, user stories and UAT traceability.",
+      tags: ["BRD", "Process Mapping", "UAT", "Traceability"],
+    },
     {
       icon: "chart",
       domain: "Profitability",
@@ -52,13 +61,6 @@ export const analysisWork = parseContent(
       analysed:
         "competitors, prospects and campaign performance to support B2B lead generation.",
       tags: ["Market Research", "Lead Generation", "Performance Analysis"],
-    },
-    {
-      icon: "database",
-      domain: "AI Data",
-      title: "AI Data Preparation",
-      analysed: "dataset quality and consistency requirements for AI training workflows.",
-      tags: ["Data Annotation", "Data Quality", "Requirements"],
     },
     {
       icon: "database",

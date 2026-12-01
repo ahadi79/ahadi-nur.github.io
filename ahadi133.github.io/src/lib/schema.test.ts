@@ -57,19 +57,21 @@ describe("site content", () => {
     );
   });
 
-  it("orders Codveda projects before Cloudly projects and other projects", () => {
+  it("orders hospital, Codveda, Cloudly, and other projects", () => {
     const groups = projects.map((project) =>
-      project.slug.startsWith("codeveda-")
+      project.slug.startsWith("hospital-")
         ? 0
-        : project.slug.startsWith("cloudly-")
+        : project.slug.startsWith("codeveda-")
           ? 1
-          : 2,
+          : project.slug.startsWith("cloudly-")
+            ? 2
+            : 3,
     );
     expect(groups).toEqual([...groups].sort());
-    expect(projects[8].slug).toBe("cloudly-campaign-performance-dashboard");
-    expect(projects[12].slug).toBe("cloudly-content-plan-workbook");
-    expect(projects[13].slug.startsWith("codeveda-")).toBe(false);
-    expect(projects[0].slug.startsWith("codeveda-")).toBe(true);
+    expect(projects[0].slug).toBe("hospital-booking-ba-case-study");
+    expect(projects[9].slug).toBe("cloudly-campaign-performance-dashboard");
+    expect(projects[13].slug).toBe("cloudly-content-plan-workbook");
+    expect(projects[14].slug.startsWith("cloudly-")).toBe(false);
     expect(
       projects.find(
         (project) => project.slug === "cloudly-campaign-performance-dashboard",
@@ -79,8 +81,11 @@ describe("site content", () => {
     );
   });
 
-  it("orders Codveda analysis work before Cloudly and other work", () => {
+  it("orders hospital and Codveda analysis work before Cloudly and other work", () => {
+    expect(analysisWork[0].domain).toBe("Business Analysis");
+    expect(analysisWork[0].title).toBe("Hospital Appointment Booking Analysis");
     expect(analysisWork.slice(0, 8).map((item) => item.domain)).toEqual([
+      "Business Analysis",
       "Data Preparation",
       "Exploratory Analysis",
       "Social Media",
@@ -88,9 +93,8 @@ describe("site content", () => {
       "Statistical Inference",
       "Predictive Analytics",
       "Risk Prioritization",
-      "Retention Strategy",
     ]);
-    expect(analysisWork[8].title).toBe("Marketing & Market Intelligence");
+    expect(analysisWork[9].title).toBe("Marketing & Market Intelligence");
   });
 
   it("has unique project slugs", () => {

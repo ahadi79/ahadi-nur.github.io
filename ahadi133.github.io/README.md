@@ -40,8 +40,8 @@ missing field) fails `npm run build` with a message saying what is wrong.
    Public URLs; keep this host allowlist in sync with the CSP in `next.config.ts`.
 4. For a local PDF artifact, put the file in `public/assets/` and use
    `/assets/<file>.pdf` as its URL. HTTPS artifact URLs are also supported.
-5. Homepage projects are grouped by provider: CodeVeda, Cloudly, then other
-   work. Projects show three items initially; **See more** expands the
+5. Homepage projects are grouped by priority: Hospital BA case study,
+   CodeVeda, Cloudly, then other work. Projects show three items initially; **See more** expands the
    remaining items. Analysis Work displays all entries.
 
 ### Add a certificate
