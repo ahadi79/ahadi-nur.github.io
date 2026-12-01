@@ -11,7 +11,7 @@ export const experience = parseContent(
       period: "Sep 2026 – Present",
       meta: "Internship · On-site, Dhaka",
       summary:
-        "Market and GTM Intelligence: conducted B2B market research, competitor analysis, account intelligence and strategic segmentation. Growth and Marketing Analytics: managed prospect research, CRM data and multi-channel outreach, built automated Looker Studio dashboards and developed campaign optimization strategies. Product Marketing and Content Strategy: developed product positioning, SEO strategies, website content frameworks and content campaigns. Marketing Automation and AI Workflows: built Python-based research automation tools and used AI-assisted account intelligence and market research workflows. GTM and Cross-Functional Operations: supported GTM planning, campaign execution, project tracking and performance reporting with Marketing, Growth, Business and Engineering teams.",
+        "Driven B2B growth and go-to-market operations by conducting strategic market research, competitor analysis, and AI-assisted account intelligence. Built automated Looker Studio dashboards and Python-based research tools while managing CRM data, multi-channel outreach, and campaign optimization. Developed product positioning, SEO strategies, and content frameworks, collaborating across Marketing, Growth, Business, and Engineering teams to execute and track GTM campaigns.",
     },
     {
       role: "Business Analytics Intern",
