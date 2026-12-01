@@ -6,12 +6,12 @@ export const experience = parseContent(
   z.array(experienceSchema),
   [
     {
-      role: "Marketing Intern",
+      role: "Product Marketing & Analytics Intern",
       company: "Cloudly Infotech Ltd.",
       period: "Sep 2026 – Present",
       meta: "Internship · On-site, Dhaka",
       summary:
-        "B2B market and competitor research; prospect segmentation and data management in Apollo, HubSpot, Excel and Google Sheets; auto-refreshing Looker Studio dashboards for multi-product email campaigns; outreach redesign proposals; and website content, SEO/GEO strategy and A/B content testing, in close collaboration with marketing, growth, development and business teams.",
+        "Market and GTM Intelligence: conducted B2B market research, competitor analysis, account intelligence and strategic segmentation. Growth and Marketing Analytics: managed prospect research, CRM data and multi-channel outreach, built automated Looker Studio dashboards and developed campaign optimization strategies. Product Marketing and Content Strategy: developed product positioning, SEO strategies, website content frameworks and content campaigns. Marketing Automation and AI Workflows: built Python-based research automation tools and used AI-assisted account intelligence and market research workflows. GTM and Cross-Functional Operations: supported GTM planning, campaign execution, project tracking and performance reporting with Marketing, Growth, Business and Engineering teams.",
     },
     {
       role: "Business Analytics Intern",

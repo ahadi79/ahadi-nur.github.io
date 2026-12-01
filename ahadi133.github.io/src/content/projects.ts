@@ -17,19 +17,63 @@ import dataAnalysisImage from "@/assets/projects/data-analysis-exercises.png";
 import excelModelsImage from "@/assets/projects/excel-business-models.png";
 import excelSalesImage from "@/assets/projects/excel-sales.png";
 import financialImage from "@/assets/projects/financial-powerbi.png";
+import hospitalBookingImage from "@/assets/projects/hospital-booking-ba-case-study.png";
 import partyImage from "@/assets/projects/party-analytica.png";
 import worldGdpImage from "@/assets/projects/world-gdp.png";
 import { parseContent, projectSchema } from "@/lib/schema";
 
 function projectGroup(slug: string) {
-  if (slug.startsWith("codeveda-")) return 0;
-  if (slug.startsWith("cloudly-")) return 1;
-  return 2;
+  if (slug.startsWith("hospital-")) return 0;
+  if (slug.startsWith("codeveda-")) return 1;
+  if (slug.startsWith("cloudly-")) return 2;
+  return 3;
 }
 
 export const projects = parseContent(
   z.array(projectSchema),
   [
+    {
+      slug: "hospital-booking-ba-case-study",
+      title: "Hospital Appointment Booking System",
+      highlight: "Hospital",
+      tool: "BRD · User Stories · UAT · Traceability",
+      summary:
+        "An end-to-end business analysis case study for a Bangladeshi hospital appointment system, covering requirements, process flows, user stories and UAT traceability.",
+      image: hospitalBookingImage,
+      imageAlt:
+        "Hospital appointment booking business analysis cover showing the elicitation, modelling, specification and verification workflow",
+      stats: [
+        "9 BA documents",
+        "BR → UC → US → FR/NFR → UAT",
+        "Illustrative hospital scenario",
+      ],
+      links: {
+        code: "https://github.com/ahadi133/my_projects/tree/main/hospital-booking-ba-case-study",
+      },
+      caseStudy: {
+        context:
+          "A complete, illustrative business analysis portfolio case study for Shanti Care Hospital, a fictional mid-sized hospital in Dhaka.",
+        problem:
+          "Document how an unfamiliar appointment-booking problem would move from business objectives to traceable, testable system requirements.",
+        data: "A hypothetical hospital process with no real patient records or organisational statistics. Requirements distinguish confirmed scenario facts from assumptions and items requiring stakeholder validation.",
+        approach: [
+          "Defined the business problem, measurable objectives, scope, constraints and success indicators.",
+          "Mapped stakeholder roles, influence, responsibilities and communication needs.",
+          "Documented as-is and to-be appointment flows and identified process gaps.",
+          "Produced a BRD, use cases, functional and non-functional requirements, epics and user stories.",
+          "Prepared UAT test cases and an end-to-end traceability matrix across BR, UC, US, FR/NFR and TC IDs.",
+        ],
+        insights: [
+          "A fixed requirement-ID scheme makes gaps and coverage visible throughout the project.",
+          "Separating assumptions and TBD decisions prevents provisional design choices from being treated as confirmed facts.",
+          "The case study connects patient-facing booking needs with operational, reporting and integration requirements.",
+        ],
+        implication:
+          "The folder gives reviewers one traceable example of an analyst taking a business problem from stakeholder context to requirements and test coverage.",
+        limitations:
+          "Fictional and hypothetical: the hospital, KPIs and implementation decisions are not based on real organisational interviews or operational baselines.",
+      },
+    },
     {
       slug: "cloudly-campaign-performance-dashboard",
       title: "Email Campaign Performance Dashboard",

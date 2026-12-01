@@ -63,6 +63,12 @@ test.describe("home page", () => {
     await expect(
       projects.getByRole("heading", {
         level: 3,
+        name: "Hospital Appointment Booking System",
+      }),
+    ).toBeVisible();
+    await expect(
+      projects.getByRole("heading", {
+        level: 3,
         name: "Customer Churn SQL Analysis",
       }),
     ).toBeHidden();
