@@ -3,6 +3,7 @@ import { IconTile } from "@/components/ui/Icon";
 import { Reveal } from "@/components/ui/Reveal";
 import { Section } from "@/components/ui/Section";
 import { TagList } from "@/components/ui/TagPill";
+import { SeeMoreList } from "@/components/sections/projects/SeeMoreList";
 import type { AnalysisWork as AnalysisWorkItem } from "@/types/content";
 
 export function AnalysisWork({ items }: { items: readonly AnalysisWorkItem[] }) {
@@ -13,11 +14,15 @@ export function AnalysisWork({ items }: { items: readonly AnalysisWorkItem[] }) 
       subtitle="Business problems I've broken down with data"
       band="light"
     >
-      <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <SeeMoreList
+        as="ul"
+        className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
+        buttonContainerClassName="col-span-full"
+      >
         {items.map((item, index) => (
           <AnalysisWorkCard key={item.title} item={item} index={index} />
         ))}
-      </ul>
+      </SeeMoreList>
     </Section>
   );
 }

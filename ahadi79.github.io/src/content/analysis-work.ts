@@ -13,7 +13,7 @@ const codvedaDomains = new Set([
 ]);
 
 function analysisWorkGroup(domain: string) {
-  if (domain === "Business Analysis") return 0;
+  if (domain === "Business Analysis" || domain === "Product Analysis") return 0;
   if (codvedaDomains.has(domain)) return 1;
   if (domain === "Marketing") return 2;
   return 3;
@@ -29,6 +29,19 @@ export const analysisWork = parseContent(
       analysed:
         "a fictional hospital booking problem into stakeholders, process flows, requirements, user stories and UAT traceability.",
       tags: ["BRD", "Process Mapping", "UAT", "Traceability"],
+    },
+    {
+      icon: "chart",
+      domain: "Product Analysis",
+      title: "TaskFlow Seat Wall Upgrade",
+      analysed:
+        "10,000 fictional SaaS upgrade flows to find role and billing friction behind a 19.8% conversion rate, then size an MVP and its experiment.",
+      tags: [
+        "Funnel Analysis",
+        "Root Cause",
+        "Opportunity Sizing",
+        "PRD & Experiment Design",
+      ],
     },
     {
       icon: "chart",

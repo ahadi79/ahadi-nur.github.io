@@ -81,11 +81,12 @@ describe("site content", () => {
     );
   });
 
-  it("orders hospital and Codveda analysis work before Cloudly and other work", () => {
+  it("keeps TaskFlow after hospital and Codveda analysis before other work", () => {
     expect(analysisWork[0].domain).toBe("Business Analysis");
     expect(analysisWork[0].title).toBe("Hospital Appointment Booking Analysis");
-    expect(analysisWork.slice(0, 8).map((item) => item.domain)).toEqual([
-      "Business Analysis",
+    expect(analysisWork[1].domain).toBe("Product Analysis");
+    expect(analysisWork[1].title).toBe("TaskFlow Seat Wall Upgrade");
+    expect(analysisWork.slice(2, 10).map((item) => item.domain)).toEqual([
       "Data Preparation",
       "Exploratory Analysis",
       "Social Media",
@@ -93,8 +94,9 @@ describe("site content", () => {
       "Statistical Inference",
       "Predictive Analytics",
       "Risk Prioritization",
+      "Retention Strategy",
     ]);
-    expect(analysisWork[9].title).toBe("Marketing & Market Intelligence");
+    expect(analysisWork[10].title).toBe("Marketing & Market Intelligence");
   });
 
   it("has unique project slugs", () => {
