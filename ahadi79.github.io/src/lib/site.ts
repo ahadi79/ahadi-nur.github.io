@@ -1,6 +1,5 @@
-// TODO(Ahadi): replace with the real address after the first Vercel deploy
-// (or your custom domain). Used for canonical URLs, the sitemap and OG images.
-export const siteUrl = "https://ahadi-portfolio.vercel.app";
+// Used for canonical URLs, the sitemap and OG images.
+export const siteUrl = "https://ahadinur.vercel.app";
 
 export const navLinks = [
   { href: "#about", label: "About", id: "about" },
