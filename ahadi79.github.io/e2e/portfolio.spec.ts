@@ -54,9 +54,7 @@ test.describe("home page", () => {
     await expect(trigger).toBeFocused();
   });
 
-  test("projects reveal additional items while all analysis work stays visible", async ({
-    page,
-  }) => {
+  test("projects and analysis work reveal additional items", async ({ page }) => {
     await page.goto("/");
 
     const projects = page.locator("#projects");
@@ -88,20 +86,35 @@ test.describe("home page", () => {
     ).toBeHidden();
 
     const analysisWork = page.locator("#analysis-work");
-    await expect(analysisWork.getByRole("heading", { level: 3 })).toHaveCount(13);
+    const analysisHeadings = analysisWork.getByRole("heading", { level: 3 });
+    await expect(analysisHeadings).toHaveCount(3);
+    await expect(analysisHeadings.nth(0)).toHaveText(
+      "Hospital Appointment Booking Analysis",
+    );
+    await expect(analysisHeadings.nth(1)).toHaveText("TaskFlow Seat Wall Upgrade");
+    await expect(
+      analysisWork.getByRole("heading", {
+        level: 3,
+        name: "Churn Segmentation with SQL",
+      }),
+    ).toBeHidden();
+    await expect(
+      analysisWork.getByRole("heading", {
+        level: 3,
+        name: "Hospital Appointment Booking Analysis",
+      }),
+    ).toBeVisible();
+
+    await analysisWork.getByRole("button", { name: "See more" }).click();
+    await expect(analysisHeadings).toHaveCount(14);
     await expect(
       analysisWork.getByRole("heading", {
         level: 3,
         name: "Churn Segmentation with SQL",
       }),
     ).toBeVisible();
-    await expect(
-      analysisWork.getByRole("heading", {
-        level: 3,
-        name: "Profitability & Cost Analysis",
-      }),
-    ).toBeVisible();
-    await expect(analysisWork.getByRole("button", { name: "See more" })).toHaveCount(0);
+    await analysisWork.getByRole("button", { name: "Show less" }).click();
+    await expect(analysisWork.getByRole("heading", { level: 3 })).toHaveCount(3);
   });
 
   test("contact section links to email and LinkedIn", async ({ page }) => {
