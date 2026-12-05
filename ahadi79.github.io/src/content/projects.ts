@@ -399,7 +399,7 @@ export const projects = parseContent(
         "Dashboard preview with country filters, economic KPI cards, a country comparison scatter plot, and charts of GDP composition and trends",
       stats: ["Country and year filters", "GDP, trade, and development indicators"],
       links: {
-        live: "https://datastudio.google.com/s/nVC8O81DXS8",
+        live: "https://datastudio.google.com/reporting/5ae79531-9de7-4caa-9123-f199334ca6d9?s=nVC8O81DXS8",
       },
       caseStudy: {
         context:
