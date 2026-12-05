@@ -2,7 +2,7 @@
 
 This repository hosts the personal portfolio website for Mirza Anto Ahadi Nur, a Data-Driven Business Analyst.
 
-The live website app is located in the `ahadi133.github.io/` folder and is built with:
+The live website app is located in the `ahadi79.github.io/` folder and is built with:
 
 - Next.js 16 (App Router)
 - TypeScript
@@ -30,7 +30,7 @@ Most content is edited in `src/content/`, which keeps the website easy to mainta
 ```text
 .
 ├── README.md
-├── ahadi133.github.io/
+├── ahadi79.github.io/
 │   ├── src/
 │   ├── public/
 │   ├── package.json
@@ -42,12 +42,12 @@ Most content is edited in `src/content/`, which keeps the website easy to mainta
 └── ...
 ```
 
-The `ahadi133.github.io/` directory contains the main application and is the working project folder.
+The `ahadi79.github.io/` directory contains the main application and is the working project folder.
 
 ## Run locally
 
 ```bash
-cd ahadi133.github.io
+cd ahadi79.github.io
 npm install
 npm run dev
 ```
@@ -73,7 +73,7 @@ The site content is organized for simple updates:
 ## Quality checks
 
 ```bash
-cd ahadi133.github.io
+cd ahadi79.github.io
 npm run lint
 npm run typecheck
 npm test

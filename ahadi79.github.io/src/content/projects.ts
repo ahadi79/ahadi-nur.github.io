@@ -48,7 +48,7 @@ export const projects = parseContent(
         "Illustrative hospital scenario",
       ],
       links: {
-        code: "https://github.com/ahadi133/my_projects/tree/main/hospital-booking-ba-case-study",
+        code: "https://github.com/ahadi79/my_projects/tree/main/hospital-booking-ba-case-study",
       },
       caseStudy: {
         context:
@@ -279,7 +279,7 @@ export const projects = parseContent(
         "Tableau dashboard with a KPI strip, profit-vs-sales scatter, margin trend, marketing cost by product and a US state profit map",
       stats: ["5 linked views", "~10% profit conversion"],
       links: {
-        code: "https://github.com/ahadi133/my_projects/tree/main/cost-benefit-tableau",
+        code: "https://github.com/ahadi79/my_projects/tree/main/cost-benefit-tableau",
       },
       caseStudy: {
         context:
@@ -318,7 +318,7 @@ export const projects = parseContent(
         "Power BI dashboard with slicers, profit margin and EPS gauges, KPI cards against goals, cash-flow lines, equity bars and a market cap and revenue combo chart",
       stats: ["16 visuals", "8 companies", "2005–2025"],
       links: {
-        code: "https://github.com/ahadi133/my_projects/tree/main/financial-market-powerbi",
+        code: "https://github.com/ahadi79/my_projects/tree/main/financial-market-powerbi",
       },
       caseStudy: {
         context:
@@ -358,7 +358,7 @@ export const projects = parseContent(
         "Analytica influence diagram linking Party Location, Weather, Sunshine and Utility nodes, with a mean value chart",
       stats: ["3 options", "0–100% sweep", "≈87.5% threshold"],
       links: {
-        code: "https://github.com/ahadi133/my_projects/tree/main/party-problem-analytica",
+        code: "https://github.com/ahadi79/my_projects/tree/main/party-problem-analytica",
       },
       caseStudy: {
         context:
@@ -434,7 +434,7 @@ export const projects = parseContent(
         "Excel sales dashboard with monthly performance and product and market summaries",
       stats: ["700 transaction rows", "Monthly and product summaries"],
       links: {
-        code: "https://github.com/ahadi133/my_projects/tree/main/excel-sales-dashboard",
+        code: "https://github.com/ahadi79/my_projects/tree/main/excel-sales-dashboard",
       },
       caseStudy: {
         context:
@@ -469,7 +469,7 @@ export const projects = parseContent(
         "Spreadsheet model preview showing decision variables, assumptions, constraints, and scenario results",
       stats: ["Break-even modeling", "Product-mix optimization", "Scenario analysis"],
       links: {
-        code: "https://github.com/ahadi133/my_projects/tree/main/excel-business-modeling",
+        code: "https://github.com/ahadi79/my_projects/tree/main/excel-business-modeling",
       },
       caseStudy: {
         context:
@@ -505,7 +505,7 @@ export const projects = parseContent(
         "Analysis workbook preview with housing data, SAT scores, regression output, and interpretation sections",
       stats: ["House-price analysis", "Math and verbal SAT scores"],
       links: {
-        code: "https://github.com/ahadi133/my_projects/tree/main/data-analysis-exercises",
+        code: "https://github.com/ahadi79/my_projects/tree/main/data-analysis-exercises",
       },
       caseStudy: {
         context:
@@ -541,7 +541,7 @@ export const projects = parseContent(
         "Three-stage data preparation graphic showing raw social posts and Iris records being standardized into analysis-ready datasets",
       stats: ["710 social posts", "150 Iris observations", "3 sentiment groups"],
       links: {
-        code: "https://github.com/ahadi133/codeveda_BA-projects/tree/main/data_preparation_and_exploration/data_cleaning",
+        code: "https://github.com/ahadi79/codeveda_BA-projects/tree/main/data_preparation_and_exploration/data_cleaning",
       },
       caseStudy: {
         context:
@@ -577,7 +577,7 @@ export const projects = parseContent(
       imageAlt: "Iris scatter plot comparing sepal and petal measurements by species",
       stats: ["150 observations", "50 records per species"],
       links: {
-        code: "https://github.com/ahadi133/codeveda_BA-projects/tree/main/data_preparation_and_exploration/exploratory_data_analysis",
+        code: "https://github.com/ahadi79/codeveda_BA-projects/tree/main/data_preparation_and_exploration/exploratory_data_analysis",
       },
       caseStudy: {
         context:
@@ -616,7 +616,7 @@ export const projects = parseContent(
         "64.5 average engagement per post",
       ],
       links: {
-        code: "https://github.com/ahadi133/codeveda_BA-projects/tree/main/business_intelligence_and_decision_support/bi_reporting",
+        code: "https://github.com/ahadi79/codeveda_BA-projects/tree/main/business_intelligence_and_decision_support/bi_reporting",
       },
       caseStudy: {
         context:
@@ -657,7 +657,7 @@ export const projects = parseContent(
         "51.7% churn with 4+ service calls",
       ],
       links: {
-        code: "https://github.com/ahadi133/codeveda_BA-projects/tree/main/business_intelligence_and_decision_support/sql_analysis",
+        code: "https://github.com/ahadi79/codeveda_BA-projects/tree/main/business_intelligence_and_decision_support/sql_analysis",
       },
       caseStudy: {
         context:
@@ -693,7 +693,7 @@ export const projects = parseContent(
         "Statistical analysis charts comparing service calls and customer churn rates",
       stats: ["14.49% estimated churn", "95% CI: 13.34%-15.73%", "Cohen's d: 0.50"],
       links: {
-        code: "https://github.com/ahadi133/codeveda_BA-projects/tree/main/business_intelligence_and_decision_support/statistical_analysis",
+        code: "https://github.com/ahadi79/codeveda_BA-projects/tree/main/business_intelligence_and_decision_support/statistical_analysis",
       },
       caseStudy: {
         context:
@@ -734,7 +734,7 @@ export const projects = parseContent(
         "House-price random-forest R²: 0.879",
       ],
       links: {
-        code: "https://github.com/ahadi133/codeveda_BA-projects/tree/main/predictive_risk_and_strategy_analytics/predictive_modeling",
+        code: "https://github.com/ahadi79/codeveda_BA-projects/tree/main/predictive_risk_and_strategy_analytics/predictive_modeling",
       },
       caseStudy: {
         context:
@@ -771,7 +771,7 @@ export const projects = parseContent(
         "Risk analysis charts summarizing customers segmented into churn probability bands",
       stats: ["3 risk bands", "Probability-based prioritization"],
       links: {
-        code: "https://github.com/ahadi133/codeveda_BA-projects/tree/main/predictive_risk_and_strategy_analytics/risk_analysis",
+        code: "https://github.com/ahadi79/codeveda_BA-projects/tree/main/predictive_risk_and_strategy_analytics/risk_analysis",
       },
       caseStudy: {
         context:
@@ -810,7 +810,7 @@ export const projects = parseContent(
         "Assumption-driven estimates",
       ],
       links: {
-        code: "https://github.com/ahadi133/codeveda_BA-projects/tree/main/predictive_risk_and_strategy_analytics/prescriptive_analytics",
+        code: "https://github.com/ahadi79/codeveda_BA-projects/tree/main/predictive_risk_and_strategy_analytics/prescriptive_analytics",
       },
       caseStudy: {
         context:

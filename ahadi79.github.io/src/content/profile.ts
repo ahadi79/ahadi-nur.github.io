@@ -13,7 +13,7 @@ export const profile = parseContent(
       "I take raw, messy, or fragmented business data and structure it into analysis: dashboards, reports, and decision-support outputs that make it easier to make a call.",
     email: "ahadi.nur36@gmail.com",
     linkedin: "https://www.linkedin.com/in/ahadi-nur-m8055aan/",
-    github: "https://github.com/ahadi133",
+    github: "https://github.com/ahadi79",
     // TODO(Ahadi): add the CV to public/assets/ and set cvUrl: "/assets/Ahadi-Nur-CV.pdf"
     cvUrl: undefined,
     // TODO(Ahadi): paste a public Spline scene URL to replace the photo in the hero.
