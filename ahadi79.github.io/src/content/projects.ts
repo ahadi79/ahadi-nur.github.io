@@ -19,14 +19,23 @@ import excelSalesImage from "@/assets/projects/excel-sales.png";
 import financialImage from "@/assets/projects/financial-powerbi.png";
 import hospitalBookingImage from "@/assets/projects/hospital-booking-ba-case-study.png";
 import partyImage from "@/assets/projects/party-analytica.png";
+import taskflowImage from "@/assets/projects/taskflow-seat-wall-upgrade.png";
 import worldGdpImage from "@/assets/projects/world-gdp.png";
 import { parseContent, projectSchema } from "@/lib/schema";
 
+const featuredProjectSlugs = [
+  "hospital-booking-ba-case-study",
+  "codeveda-customer-churn-sql-analysis",
+  "financial-market-dashboard",
+  "taskflow-seat-wall-upgrade",
+];
+
 function projectGroup(slug: string) {
-  if (slug.startsWith("hospital-")) return 0;
-  if (slug.startsWith("codeveda-")) return 1;
-  if (slug.startsWith("cloudly-")) return 2;
-  return 3;
+  const featuredIndex = featuredProjectSlugs.indexOf(slug);
+  if (featuredIndex !== -1) return featuredIndex;
+  if (slug.startsWith("codeveda-")) return 4;
+  if (slug.startsWith("cloudly-")) return 5;
+  return 6;
 }
 
 export const projects = parseContent(
@@ -72,6 +81,48 @@ export const projects = parseContent(
           "The folder gives reviewers one traceable example of an analyst taking a business problem from stakeholder context to requirements and test coverage.",
         limitations:
           "Fictional and hypothetical: the hospital, KPIs and implementation decisions are not based on real organisational interviews or operational baselines.",
+      },
+    },
+    {
+      slug: "taskflow-seat-wall-upgrade",
+      title: "TaskFlow Seat Wall Upgrade",
+      highlight: "TaskFlow",
+      tool: "Funnel analysis · Root cause · PRD · Experiment design",
+      summary:
+        "An end-to-end product case study using a 10,000-workspace mock funnel to diagnose upgrade friction, size the opportunity, define an MVP, and plan an experiment.",
+      image: taskflowImage,
+      imageAlt:
+        "Funnel graphic showing how 10,000 fictional TaskFlow workspaces progressed from the seat limit to upgrade or drop-off",
+      stats: [
+        "10,000-workspace mock funnel",
+        "19.84% baseline conversion",
+        "+8.2 pp target lift",
+      ],
+      links: {
+        code: "https://github.com/ahadi79/my_projects/tree/main/taskflow-product-case-study",
+      },
+      caseStudy: {
+        context:
+          "A product-analysis case study for TaskFlow, a fictional B2B SaaS project-management tool with a freemium seat limit.",
+        problem:
+          "Only 1,984 of 10,000 Free workspaces that reached the 10-seat limit upgraded. The case study investigates whether friction in the upgrade flow, rather than lack of willingness to pay, explains the drop-off.",
+        data: "Mock 90-day funnel and support data: 10,000 workspaces reached the seat wall, 6,200 clicked upgrade, 3,100 reached checkout, and 1,984 completed payment. All product, customer, and revenue figures are fictional.",
+        approach: [
+          "Reconciled the funnel and clarified that the 68% figure applies to upgrade clickers, not to all workspaces.",
+          "Compared role-and-permissions and checkout drop-off, separating measured friction from root-cause hypotheses that still need validation.",
+          "Sized a proposed conversion increase from 19.8% to 28.0%, with the revenue estimate explicitly tied to mock-data assumptions.",
+          "Defined an MVP with Request-a-Seat for non-admins, clearer Free Guest roles, and a daily pro-rated price shown before confirmation; excluded automatic seat purchases.",
+          "Outlined a workspace-level 50/50 experiment with 1,017 workspaces per arm to detect a 5-point lift, followed by a 14-day outcome window.",
+        ],
+        insights: [
+          "Half of the upgrade clickers who reached the roles-and-permissions step left before checkout, and 36% of checkout arrivals did not complete payment.",
+          "The case study identifies unclear billing ownership and an unseen pro-rated charge as supported friction points, while marking the exact causes as hypotheses to validate.",
+          "The stated 28% conversion target is an 8.2-point increase; estimated monthly revenue impact depends on the mock-data assumptions.",
+        ],
+        implication:
+          "Make seat requests, role costs, and the pro-rated charge understandable before payment, then test whether those changes improve paid upgrades without increasing refunds.",
+        limitations:
+          "All funnel, ticket, interview, pricing, and revenue figures are fictional or assumption-based. The case study proposes an experiment; it does not report a live product result.",
       },
     },
     {

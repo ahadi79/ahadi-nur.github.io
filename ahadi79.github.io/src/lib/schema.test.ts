@@ -45,6 +45,7 @@ describe("site content", () => {
         "cloudly-outreach-process-redesign",
         "cloudly-website-content-brief",
         "cloudly-content-plan-workbook",
+        "taskflow-seat-wall-upgrade",
         "codeveda-data-cleaning",
         "codeveda-iris-exploratory-analysis",
         "codeveda-social-media-sentiment-dashboard",
@@ -57,9 +58,14 @@ describe("site content", () => {
     );
   });
 
-  it("orders hospital, Codveda, Cloudly, and other projects", () => {
+  it("features hospital, churn, financial Power BI, and TaskFlow in order", () => {
     const groups = projects.map((project) =>
-      project.slug.startsWith("hospital-")
+      [
+        "hospital-booking-ba-case-study",
+        "codeveda-customer-churn-sql-analysis",
+        "financial-market-dashboard",
+        "taskflow-seat-wall-upgrade",
+      ].includes(project.slug)
         ? 0
         : project.slug.startsWith("codeveda-")
           ? 1
@@ -67,11 +73,16 @@ describe("site content", () => {
             ? 2
             : 3,
     );
-    expect(groups).toEqual([...groups].sort());
-    expect(projects[0].slug).toBe("hospital-booking-ba-case-study");
-    expect(projects[9].slug).toBe("cloudly-campaign-performance-dashboard");
-    expect(projects[13].slug).toBe("cloudly-content-plan-workbook");
-    expect(projects[14].slug.startsWith("cloudly-")).toBe(false);
+    expect(projects.slice(0, 4).map((project) => project.slug)).toEqual([
+      "hospital-booking-ba-case-study",
+      "codeveda-customer-churn-sql-analysis",
+      "financial-market-dashboard",
+      "taskflow-seat-wall-upgrade",
+    ]);
+    expect(groups.slice(4)).toEqual([...groups.slice(4)].sort());
+    expect(projects[11].slug).toBe("cloudly-campaign-performance-dashboard");
+    expect(projects[15].slug).toBe("cloudly-content-plan-workbook");
+    expect(projects[16].slug.startsWith("cloudly-")).toBe(false);
     expect(
       projects.find(
         (project) => project.slug === "cloudly-campaign-performance-dashboard",
@@ -81,22 +92,15 @@ describe("site content", () => {
     );
   });
 
-  it("keeps TaskFlow after hospital and Codveda analysis before other work", () => {
-    expect(analysisWork[0].domain).toBe("Business Analysis");
-    expect(analysisWork[0].title).toBe("Hospital Appointment Booking Analysis");
-    expect(analysisWork[1].domain).toBe("Product Analysis");
-    expect(analysisWork[1].title).toBe("TaskFlow Seat Wall Upgrade");
-    expect(analysisWork.slice(2, 10).map((item) => item.domain)).toEqual([
-      "Data Preparation",
-      "Exploratory Analysis",
-      "Social Media",
-      "Customer Churn",
-      "Statistical Inference",
-      "Predictive Analytics",
-      "Risk Prioritization",
-      "Retention Strategy",
+  it("keeps only analysis and documentation work in Analysis Work", () => {
+    expect(analysisWork.map((item) => item.title)).toEqual([
+      "Hospital Appointment Booking Analysis",
+      "TaskFlow Seat Wall Upgrade",
+      "Profitability & Cost Analysis",
+      "Churn Segmentation with SQL",
+      "Customer Churn Evidence & Uncertainty",
+      "Capacity-Constrained Retention Scenarios",
     ]);
-    expect(analysisWork[10].title).toBe("Marketing & Market Intelligence");
   });
 
   it("has unique project slugs", () => {
