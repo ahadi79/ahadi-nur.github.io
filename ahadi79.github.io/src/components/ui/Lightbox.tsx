@@ -11,10 +11,18 @@ type LightboxProps = {
   title: string;
   sizes: string;
   className?: string;
+  imageClassName?: string;
 };
 
 /** Thumbnail button that opens the full-size image in a dialog. */
-export function Lightbox({ image, alt, title, sizes, className }: LightboxProps) {
+export function Lightbox({
+  image,
+  alt,
+  title,
+  sizes,
+  className,
+  imageClassName,
+}: LightboxProps) {
   return (
     <Modal
       size="xl"
@@ -33,7 +41,10 @@ export function Lightbox({ image, alt, title, sizes, className }: LightboxProps)
             alt={alt}
             sizes={sizes}
             placeholder="blur"
-            className="h-auto w-full transition duration-500 group-hover:scale-[1.03]"
+            className={cn(
+              "h-auto w-full transition duration-500 group-hover:scale-[1.03]",
+              imageClassName,
+            )}
           />
           <span className="absolute right-3 bottom-3 rounded-full bg-bg/80 p-2 text-text opacity-0 transition group-hover:opacity-100 group-focus-visible:opacity-100">
             <Maximize2 size={16} aria-hidden />

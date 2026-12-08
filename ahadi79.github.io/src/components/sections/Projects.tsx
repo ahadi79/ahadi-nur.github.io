@@ -1,6 +1,6 @@
 import { Section } from "@/components/ui/Section";
 import type { Project } from "@/types/content";
-import { ProjectRow } from "./projects/ProjectRow";
+import { ProjectCard } from "./projects/ProjectCard";
 import { SeeMoreList } from "./projects/SeeMoreList";
 
 export function Projects({ projects }: { projects: readonly Project[] }) {
@@ -8,11 +8,14 @@ export function Projects({ projects }: { projects: readonly Project[] }) {
     <Section
       id="projects"
       title="My Projects"
-      subtitle="Dashboards and decision models, with the full case study behind each one"
+      subtitle="Analysis, documentation and decision models, with a full case study behind each one"
     >
-      <SeeMoreList className="space-y-24 sm:space-y-32">
-        {projects.map((project, index) => (
-          <ProjectRow key={project.slug} project={project} reversed={index % 2 === 1} />
+      <SeeMoreList
+        initialCount={4}
+        className="grid items-stretch gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"
+      >
+        {projects.map((project) => (
+          <ProjectCard key={project.slug} project={project} />
         ))}
       </SeeMoreList>
     </Section>
