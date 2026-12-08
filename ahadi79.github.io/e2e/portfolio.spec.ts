@@ -54,10 +54,21 @@ test.describe("home page", () => {
     await expect(trigger).toBeFocused();
   });
 
-  test("projects and analysis work reveal additional items", async ({ page }) => {
+  test("projects and analysis work reveal additional items", async ({
+    page,
+    isMobile,
+  }) => {
     await page.goto("/");
 
     const projects = page.locator("#projects");
+    const projectGrid = projects.locator(".grid").first();
+    await expect
+      .poll(() =>
+        projectGrid.evaluate(
+          (element) => getComputedStyle(element).gridTemplateColumns.split(" ").length,
+        ),
+      )
+      .toBe(isMobile ? 1 : 4);
     await expect(
       projects.getByRole("heading", {
         level: 3,
@@ -69,8 +80,26 @@ test.describe("home page", () => {
         level: 3,
         name: "Customer Churn SQL Analysis",
       }),
-    ).toBeHidden();
+    ).toBeVisible();
+    await expect(
+      projects.getByRole("heading", {
+        level: 3,
+        name: "Financial Market Performance Dashboard",
+      }),
+    ).toBeVisible();
+    await expect(
+      projects.getByRole("heading", {
+        level: 3,
+        name: "TaskFlow Seat Wall Upgrade",
+      }),
+    ).toBeVisible();
     await projects.getByRole("button", { name: "See more" }).click();
+    await expect(
+      projects.getByRole("heading", {
+        level: 3,
+        name: "TaskFlow Seat Wall Upgrade",
+      }),
+    ).toBeVisible();
     await expect(
       projects.getByRole("heading", {
         level: 3,
@@ -78,6 +107,12 @@ test.describe("home page", () => {
       }),
     ).toBeVisible();
     await projects.getByRole("button", { name: "Show less" }).click();
+    await expect(
+      projects.getByRole("heading", {
+        level: 3,
+        name: "TaskFlow Seat Wall Upgrade",
+      }),
+    ).toBeVisible();
     await expect(
       projects.getByRole("heading", {
         level: 3,
@@ -106,7 +141,7 @@ test.describe("home page", () => {
     ).toBeVisible();
 
     await analysisWork.getByRole("button", { name: "See more" }).click();
-    await expect(analysisHeadings).toHaveCount(14);
+    await expect(analysisHeadings).toHaveCount(6);
     await expect(
       analysisWork.getByRole("heading", {
         level: 3,
