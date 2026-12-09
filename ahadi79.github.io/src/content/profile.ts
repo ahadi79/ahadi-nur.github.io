@@ -6,7 +6,7 @@ export const profile = parseContent(
   {
     name: "Mirza Anto Ahadi Nur",
     shortName: "Ahadi",
-    role: "Data-Driven Business Analyst",
+    role: "Product & Business Analyst",
     location: "Dhaka, Bangladesh",
     tagline: "Business questions, answered with data.",
     intro:
