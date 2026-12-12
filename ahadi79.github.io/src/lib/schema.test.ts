@@ -98,6 +98,7 @@ describe("site content", () => {
   it("keeps only analysis and documentation work in Analysis Work", () => {
     expect(analysisWork.map((item) => item.title)).toEqual([
       "Hospital Appointment Booking Analysis",
+      "Inventory & Procurement Management System (IPMS)",
       "TaskFlow Seat Wall Upgrade",
       "Profitability & Cost Analysis",
       "Churn Segmentation with SQL",
