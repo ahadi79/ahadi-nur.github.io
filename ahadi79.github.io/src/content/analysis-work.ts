@@ -13,6 +13,14 @@ export const analysisWork = parseContent(
       tags: ["BRD", "Process Mapping", "UAT", "Traceability"],
     },
     {
+      icon: "briefcase",
+      domain: "Business Analysis",
+      title: "Inventory & Procurement Management System (IPMS)",
+      analysed:
+        "a fictional distributor's fragmented inventory and purchasing processes into a reviewed, traceable requirements pack with 24 functional requirements and 32 UAT scenarios.",
+      tags: ["Process Analysis", "Requirements Review", "BRD", "UAT"],
+    },
+    {
       icon: "chart",
       domain: "Product Analysis",
       title: "TaskFlow Seat Wall Upgrade",

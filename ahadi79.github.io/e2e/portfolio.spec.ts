@@ -126,7 +126,10 @@ test.describe("home page", () => {
     await expect(analysisHeadings.nth(0)).toHaveText(
       "Hospital Appointment Booking Analysis",
     );
-    await expect(analysisHeadings.nth(1)).toHaveText("TaskFlow Seat Wall Upgrade");
+    await expect(analysisHeadings.nth(1)).toHaveText(
+      "Inventory & Procurement Management System (IPMS)",
+    );
+    await expect(analysisHeadings.nth(2)).toHaveText("TaskFlow Seat Wall Upgrade");
     await expect(
       analysisWork.getByRole("heading", {
         level: 3,
@@ -141,7 +144,7 @@ test.describe("home page", () => {
     ).toBeVisible();
 
     await analysisWork.getByRole("button", { name: "See more" }).click();
-    await expect(analysisHeadings).toHaveCount(6);
+    await expect(analysisHeadings).toHaveCount(7);
     await expect(
       analysisWork.getByRole("heading", {
         level: 3,
