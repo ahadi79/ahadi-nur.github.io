@@ -164,7 +164,7 @@ test.describe("home page", () => {
     );
     await expect(
       contact.getByRole("link", { name: "Message on LinkedIn" }),
-    ).toHaveAttribute("href", "https://www.linkedin.com/in/ahadi-nur-m8055aan/");
+    ).toHaveAttribute("href", "https://www.linkedin.com/in/ahadi-nur/");
   });
 });
 
