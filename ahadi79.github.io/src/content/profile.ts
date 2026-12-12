@@ -21,7 +21,7 @@ export const profile = parseContent(
     photo,
     education: [
       {
-        degree: "Bachelor of Business Studies in Management Information Systems (MIS)",
+        degree: "Bachelor of Business Administration in Management Information Systems (MIS)",
         institution: "University of Dhaka",
         period: "From 2022 to 2026",
       },
