@@ -90,7 +90,7 @@ test.describe("home page", () => {
     await expect(
       projects.getByRole("heading", {
         level: 3,
-        name: "TaskFlow Seat Wall Upgrade",
+        name: "Inventory & Procurement Management System (IPMS)",
       }),
     ).toBeVisible();
     await projects.getByRole("button", { name: "See more" }).click();
@@ -112,7 +112,7 @@ test.describe("home page", () => {
         level: 3,
         name: "TaskFlow Seat Wall Upgrade",
       }),
-    ).toBeVisible();
+    ).toBeHidden();
     await expect(
       projects.getByRole("heading", {
         level: 3,
