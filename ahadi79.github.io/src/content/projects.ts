@@ -18,6 +18,7 @@ import excelModelsImage from "@/assets/projects/excel-business-models.png";
 import excelSalesImage from "@/assets/projects/excel-sales.png";
 import financialImage from "@/assets/projects/financial-powerbi.png";
 import hospitalBookingImage from "@/assets/projects/hospital-booking-ba-case-study.png";
+import ipmsDashboardImage from "@/assets/projects/ipms-dashboard-mockup.png";
 import partyImage from "@/assets/projects/party-analytica.png";
 import taskflowImage from "@/assets/projects/taskflow-seat-wall-upgrade.png";
 import worldGdpImage from "@/assets/projects/world-gdp.png";
@@ -27,15 +28,16 @@ const featuredProjectSlugs = [
   "hospital-booking-ba-case-study",
   "codeveda-customer-churn-sql-analysis",
   "financial-market-dashboard",
+  "ipms-inventory-procurement-management-system",
   "taskflow-seat-wall-upgrade",
 ];
 
 function projectGroup(slug: string) {
   const featuredIndex = featuredProjectSlugs.indexOf(slug);
   if (featuredIndex !== -1) return featuredIndex;
-  if (slug.startsWith("codeveda-")) return 4;
-  if (slug.startsWith("cloudly-")) return 5;
-  return 6;
+  if (slug.startsWith("codeveda-")) return 5;
+  if (slug.startsWith("cloudly-")) return 6;
+  return 7;
 }
 
 export const projects = parseContent(
@@ -123,6 +125,48 @@ export const projects = parseContent(
           "Make seat requests, role costs, and the pro-rated charge understandable before payment, then test whether those changes improve paid upgrades without increasing refunds.",
         limitations:
           "All funnel, ticket, interview, pricing, and revenue figures are fictional or assumption-based. The case study proposes an experiment; it does not report a live product result.",
+      },
+    },
+    {
+      slug: "ipms-inventory-procurement-management-system",
+      title: "Inventory & Procurement Management System (IPMS)",
+      highlight: "Inventory",
+      tool: "Process analysis · BRD · FRD · UAT",
+      summary:
+        "A requirements-review case study translating fragmented inventory and purchasing operations at a fictional Bangladesh distributor into a traceable IPMS specification.",
+      image: ipmsDashboardImage,
+      imageAlt:
+        "Illustrative IPMS dashboard mockup with sample inventory and procurement metrics for a fictional distributor",
+      stats: [
+        "3 warehouses · ~500 SKUs",
+        "24 functional requirements",
+        "32 UAT scenarios",
+      ],
+      links: {
+        code: "https://github.com/ahadi79/my_projects/tree/main/ipms-case-study",
+      },
+      caseStudy: {
+        context:
+          "A self-initiated business-analysis case study for Apex Distribution Ltd., a fictional wholesale distributor operating three warehouses in Bangladesh and handling about 500 SKUs.",
+        problem:
+          "Requisitions arrived by email, purchase orders were manual, receiving and stock records were disconnected, adjustments lacked explanations, low-stock alerts were absent, and management reports were assembled by hand.",
+        data: "The case uses a fictional company and illustrative baselines: 12% monthly stock discrepancy, 3–5 days for purchase approval, 2–3 days of monthly reporting work, and stockout incidents among 15% of tracked SKUs. These are not measured company results.",
+        approach: [
+          "Mapped the derived AS-IS process and the proposed requisition, approval, purchasing, receiving, transfer, adjustment, alert, and reporting workflows.",
+          "Reviewed the source requirements and documented 20 gaps, preserving source IDs while adding controls and marking unresolved questions.",
+          "Produced a BRD, 24 functional requirements, business rules, data requirements and an entity-relationship model.",
+          "Connected 15 user stories and 32 UAT scenarios through an end-to-end traceability matrix, alongside three low-fidelity screen wireframes.",
+          "Added KPI definitions, a RAID log, and an MVP sprint plan while leaving unsupported targets, costs, effort, and dates as TBD.",
+        ],
+        insights: [
+          "The source scope omitted outbound stock movements; without a defined issue or sales process, inventory balances could only increase.",
+          "Reserved stock, approval roles and limits, PO controls, and receipt exceptions need clarification before requirements can be treated as build-ready.",
+          "The case supports a requirements baseline, but the available information is insufficient to calculate ROI or set evidence-based targets.",
+        ],
+        implication:
+          "Validate the open process and authority questions with stakeholders, then establish transaction and cost baselines before making a funding or delivery commitment.",
+        limitations:
+          "The company and baseline figures are fictional or illustrative, and derived process steps require stakeholder validation. No real operational results, agreed targets, costs, ROI, effort, or dates are provided.",
       },
     },
     {
