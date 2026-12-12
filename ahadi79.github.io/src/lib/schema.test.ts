@@ -45,6 +45,7 @@ describe("site content", () => {
         "cloudly-outreach-process-redesign",
         "cloudly-website-content-brief",
         "cloudly-content-plan-workbook",
+        "ipms-inventory-procurement-management-system",
         "taskflow-seat-wall-upgrade",
         "codeveda-data-cleaning",
         "codeveda-iris-exploratory-analysis",
@@ -58,12 +59,13 @@ describe("site content", () => {
     );
   });
 
-  it("features hospital, churn, financial Power BI, and TaskFlow in order", () => {
+  it("features IPMS fourth and TaskFlow fifth", () => {
     const groups = projects.map((project) =>
       [
         "hospital-booking-ba-case-study",
         "codeveda-customer-churn-sql-analysis",
         "financial-market-dashboard",
+        "ipms-inventory-procurement-management-system",
         "taskflow-seat-wall-upgrade",
       ].includes(project.slug)
         ? 0
@@ -73,16 +75,17 @@ describe("site content", () => {
             ? 2
             : 3,
     );
-    expect(projects.slice(0, 4).map((project) => project.slug)).toEqual([
+    expect(projects.slice(0, 5).map((project) => project.slug)).toEqual([
       "hospital-booking-ba-case-study",
       "codeveda-customer-churn-sql-analysis",
       "financial-market-dashboard",
+      "ipms-inventory-procurement-management-system",
       "taskflow-seat-wall-upgrade",
     ]);
     expect(groups.slice(4)).toEqual([...groups.slice(4)].sort());
-    expect(projects[11].slug).toBe("cloudly-campaign-performance-dashboard");
-    expect(projects[15].slug).toBe("cloudly-content-plan-workbook");
-    expect(projects[16].slug.startsWith("cloudly-")).toBe(false);
+    expect(projects[12].slug).toBe("cloudly-campaign-performance-dashboard");
+    expect(projects[16].slug).toBe("cloudly-content-plan-workbook");
+    expect(projects[17].slug.startsWith("cloudly-")).toBe(false);
     expect(
       projects.find(
         (project) => project.slug === "cloudly-campaign-performance-dashboard",
